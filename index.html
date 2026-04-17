@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Brilliant Directories Demo - The All-In-One Business Search Directory Theme"
+    />
+    <title>Brilliant Directories Demo</title>
+
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="container">
+      <div class="row">
+        <div class="col-md-6 col-sm-12">
+          <div class="page-header" style="border-bottom: none; margin: 20px 0">
+            <div class="media">
+              <div class="media-left media-middle">
+                <span
+                  class="glyphicon glyphicon-user text-primary"
+                  style="font-size: 40px"
+                  aria-hidden="true"
+                ></span>
+              </div>
+              <div class="media-body">
+                <h1 class="media-heading">
+                  <strong>Brilliant Directories Demo</strong>
+                </h1>
+                <p class="text-muted lead">
+                  The All-In-One Business Search Directory Theme
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-sm-12 text-right">
+          <div style="margin-bottom: 15px">
+            <div class="btn-group" role="group" aria-label="Quick Links">
+              <a href="#" class="btn btn-default"
+                ><span
+                  class="glyphicon glyphicon-signal"
+                  aria-hidden="true"
+                ></span>
+                Blog</a
+              >
+              <a href="#" class="btn btn-default"
+                ><span
+                  class="glyphicon glyphicon-envelope"
+                  aria-hidden="true"
+                ></span>
+                Contact</a
+              >
+              <a href="#" class="btn btn-default"
+                ><span
+                  class="glyphicon glyphicon-log-in"
+                  aria-hidden="true"
+                ></span>
+                Member Login</a
+              >
+            </div>
+            <a
+              href="#"
+              class="btn btn-primary"
+              style="background-color: #112a46; border-color: #112a46"
+            >
+              <span class="glyphicon glyphicon-plus" aria-hidden="true"></span>
+              List Your Business
+            </a>
+          </div>
+
+          <form class="form-inline" role="search">
+            <div class="form-group">
+              <div class="input-group">
+                <div class="input-group-addon">
+                  <span
+                    class="glyphicon glyphicon-search"
+                    aria-hidden="true"
+                  ></span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Name or Keyword"
+                  aria-label="Search by Name or Keyword"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <div class="input-group">
+                <div class="input-group-addon">
+                  <span
+                    class="glyphicon glyphicon-send"
+                    aria-hidden="true"
+                  ></span>
+                </div>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="City or Post Code"
+                  aria-label="Search by City or Post Code"
+                />
+
+                <span class="input-group-btn">
+                  <button type="submit" class="btn btn-primary">Search</button>
+                </span>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </header>
+    <!--  nav bar -->
+    <nav class="navbar navbar-default navbar-static-top">
+      <div class="container">
+        <div class="navbar-header">
+          <button
+            type="button"
+            class="navbar-toggle collapsed"
+            data-toggle="collapse"
+            data-target="#bs-main_menu"
+            aria-expanded="false"
+          >
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="bs-main_menu">
+          <ul class="nav nav-pills nav-justified">
+            <li class="dropdown">
+              <a
+                href="#"
+                class="dropdown-toggle"
+                data-toggle="dropdown"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Member Directory <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="/search_results">All Members</a></li>
+                <li><a href="/reviews">Member Reviews</a></li>
+                <li><a href="/categories">Browse by Category</a></li>
+                <li role="separator" class="divider"></li>
+                <li>
+                  <a href="/join"
+                    ><span
+                      class="glyphicon glyphicon-plus"
+                      aria-hidden="true"
+                    ></span>
+                    Add Your Company</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a
+                href="#"
+                class="dropdown-toggle"
+                data-toggle="dropdown"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Upcoming Events <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="/events">All Events</a></li>
+                <li><a href="/events?category[]=Category+1">Category 1</a></li>
+                <li><a href="/events?category[]=Category+2">Category 2</a></li>
+                <li><a href="/events-calendar">Events Calendar</a></li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a
+                href="#"
+                class="dropdown-toggle"
+                data-toggle="dropdown"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Coupons & Deals <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="/coupons">All Coupons</a></li>
+                <li><a href="/coupons?category[]=Category+1">Category 1</a></li>
+                <li><a href="/coupons?category[]=Category+2">Category 2</a></li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a
+                href="#"
+                class="dropdown-toggle"
+                data-toggle="dropdown"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Jobs Board <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="/jobs">All Jobs</a></li>
+                <li>
+                  <a href="/jobs?employment_type[]=Full-Time">Full Time Jobs</a>
+                </li>
+                <li>
+                  <a href="/jobs?employment_type[]=Part-Time">Part Time Jobs</a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a
+                href="#"
+                class="dropdown-toggle"
+                data-toggle="dropdown"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Media Galleries <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="/photo-albums">Photo Albums</a></li>
+                <li><a href="/videos">Video Library</a></li>
+                <li><a href="/soundcloud">Audio Library</a></li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a
+                href="#"
+                class="dropdown-toggle"
+                data-toggle="dropdown"
+                role="button"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Local Classifieds <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li><a href="/classifieds">Classified Listings</a></li>
+                <li><a href="/properties">Real Estate Listings</a></li>
+                <li><a href="/products">New Products for Sale</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <section
+      class="container-fluid text-center"
+      style="
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url(&quot;https://tippie.uiowa.edu/sites/tippie.uiowa.edu/files/2022-06/linkedinheaders-desktop.jpg&quot;)
+            no-repeat center center;
+        background-size: cover;
+        min-height: 45vh;
+        padding-top: 14vh;
+        padding-bottom: 14vh;
+      "
+    >
+      <div class="container">
+        <p
+          class="text-uppercase"
+          style="
+            color: #ffffff;
+            font-size: 18px;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+          "
+        >
+          Get Quotes From Members
+        </p>
+
+        <h2
+          style="
+            color: #ffffff;
+            font-weight: bold;
+            margin-top: 0;
+            font-size: 42px;
+          "
+        >
+          Connect With The Best Matches
+        </h2>
+      </div>
+    </section>
+    <!-- Get Quotes Section -->
+    <section class="container" style="padding-top: 6vh; padding-bottom: 6vh">
+      <div class="row">
+        <div class="col-md-6">
+          <div
+            style="
+              background-color: #ffffff;
+              border: 1px solid #e2e8f0;
+              border-radius: 6px;
+              padding: 30px;
+              box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            "
+          >
+            <h3
+              style="
+                margin-top: 0;
+                color: #2d3748;
+                font-weight: bold;
+                margin-bottom: 20px;
+                padding-bottom: 15px;
+                border-bottom: 1px solid #edf2f7;
+              "
+            >
+              Get Quotes Today
+            </h3>
+
+            <form id="getQuotesForm">
+              <div class="form-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  name="name"
+                  placeholder="Enter Name"
+                  aria-label="Enter Name"
+                />
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  name="email"
+                  placeholder="Enter Email (Required)"
+                  aria-label="Enter Email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="tel"
+                  class="form-control"
+                  name="phone"
+                  placeholder="Enter Phone"
+                  aria-label="Enter Phone"
+                />
+              </div>
+
+              <div class="form-group">
+                <div class="input-group">
+                  <div class="input-group-addon">
+                    <span
+                      class="glyphicon glyphicon-th-list"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                  <select
+                    id="categorySelect"
+                    class="form-control"
+                    aria-label="Select Category"
+                  >
+                    <option value="">Select Category...</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div class="input-group">
+                  <div class="input-group-addon">
+                    <span
+                      class="glyphicon glyphicon-filter"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                  <select
+                    id="subcategorySelect"
+                    class="form-control"
+                    aria-label="Select Subcategory"
+                    disabled
+                  >
+                    <option value="">Select Subcategory...</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div class="input-group">
+                  <div class="input-group-addon">
+                    <span
+                      class="glyphicon glyphicon-send"
+                      aria-hidden="true"
+                    ></span>
+                  </div>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="City or Post Code"
+                    aria-label="Search by City or Post Code"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="text"
+                  class="form-control"
+                  name="location"
+                  placeholder="City or Post Code (Required)"
+                  aria-label="City or Post Code"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <textarea
+                  class="form-control"
+                  name="message"
+                  rows="3"
+                  placeholder="Write a message here..."
+                  aria-label="Message"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary btn-block"
+                style="
+                  background-color: #2b6cb0;
+                  border-color: #2b6cb0;
+                  padding: 10px 16px;
+                  font-size: 16px;
+                  border-radius: 4px;
+                "
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-md-5 col-md-offset-1" style="padding-top: 20px">
+          <h2
+            class="text-center"
+            style="
+              color: #1a365d;
+              font-weight: bold;
+              margin-bottom: 40px;
+              font-size: 28px;
+            "
+          >
+            The Best Way To Get Quotes
+          </h2>
+
+          <ul
+            style="
+              list-style-type: circle;
+              padding-left: 20px;
+              font-size: 18px;
+              color: #2d3748;
+              line-height: 1.5;
+            "
+          >
+            <li style="margin-bottom: 25px">
+              This is a great way to get matched with the members in our
+              directory.
+            </li>
+            <li style="margin-bottom: 25px">
+              This is a great way to get matched with the members in our
+              directory.
+            </li>
+            <li style="margin-bottom: 25px">
+              This is a great way to get matched with the members in our
+              directory.
+            </li>
+            <li style="margin-bottom: 25px">
+              This is a great way to get matched with the members in our
+              directory.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" style="padding-top: 8vh; padding-bottom: 8vh">
+      <div class="row">
+        <div class="col-12">
+          <h2
+            class="text-center"
+            style="
+              color: #112a46;
+              font-weight: bold;
+              margin-top: 0;
+              margin-bottom: 50px;
+            "
+          >
+            Frequently Asked Questions
+          </h2>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-6" style="margin-bottom: 40px">
+          <h4 style="color: #112a46; font-weight: bold; margin-bottom: 10px">
+            This is a Frequently Asked Question
+          </h4>
+          <p
+            style="color: #4a5568; line-height: 1.6; font-size: 15px; margin: 0"
+          >
+            This is an amazing answer to the that question. It's easy to create
+            page layouts and organize content on landing pages using the TABLE
+            tool in the page editor.
+          </p>
+        </div>
+
+        <div class="col-md-6" style="margin-bottom: 40px">
+          <h4 style="color: #112a46; font-weight: bold; margin-bottom: 10px">
+            This is a Frequently Asked Question
+          </h4>
+          <p
+            style="color: #4a5568; line-height: 1.6; font-size: 15px; margin: 0"
+          >
+            This is an amazing answer to the that question. It's easy to create
+            page layouts and organize content on landing pages using the TABLE
+            tool in the page editor.
+          </p>
+        </div>
+
+        <div class="col-md-6" style="margin-bottom: 40px">
+          <h4 style="color: #112a46; font-weight: bold; margin-bottom: 10px">
+            This is a Frequently Asked Question
+          </h4>
+          <p
+            style="color: #4a5568; line-height: 1.6; font-size: 15px; margin: 0"
+          >
+            This is an amazing answer to the that question. It's easy to create
+            page layouts and organize content on landing pages using the TABLE
+            tool in the page editor.
+          </p>
+        </div>
+
+        <div class="col-md-6" style="margin-bottom: 40px">
+          <h4 style="color: #112a46; font-weight: bold; margin-bottom: 10px">
+            This is a Frequently Asked Question
+          </h4>
+          <p
+            style="color: #4a5568; line-height: 1.6; font-size: 15px; margin: 0"
+          >
+            This is an amazing answer to the that question. It's easy to create
+            page layouts and organize content on landing pages using the TABLE
+            tool in the page editor.
+          </p>
+        </div>
+      </div>
+    </section>
+    <footer
+      class="container-fluid"
+      style="
+        background-color: #1c2e42;
+        color: #ffffff;
+        padding-top: 60px;
+        padding-bottom: 30px;
+      "
+    >
+      <div class="container">
+        <div class="row">
+          <div class="col-md-5 col-sm-12" style="margin-bottom: 30px">
+            <h4 style="font-weight: bold; margin-bottom: 15px">About</h4>
+            <p
+              style="
+                line-height: 1.6;
+                font-size: 15px;
+                color: #e2e8f0;
+                margin: 0;
+              "
+            >
+              Create professional directory websites with Brilliant Directories.
+              The best directory software - Brilliant Directories.
+            </p>
+          </div>
+
+          <div class="col-md-2 col-sm-4" style="margin-bottom: 30px">
+            <h4 style="font-weight: bold; margin-bottom: 15px">Website</h4>
+            <ul class="list-unstyled" style="line-height: 2.2">
+              <li>
+                <a href="#" style="color: #e2e8f0; text-decoration: none"
+                  >How It Works</a
+                >
+              </li>
+              <li>
+                <a href="#" style="color: #e2e8f0; text-decoration: none"
+                  >List Your</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-3 col-sm-4" style="margin-bottom: 30px">
+            <h4 style="font-weight: bold; margin-bottom: 15px">Search</h4>
+            <ul class="list-unstyled" style="line-height: 2.2">
+              <li>
+                <a href="#" style="color: #e2e8f0; text-decoration: none"
+                  >Browse Categories</a
+                >
+              </li>
+              <li>
+                <a href="#" style="color: #e2e8f0; text-decoration: none"
+                  >Browse Locations</a
+                >
+              </li>
+              <li>
+                <a href="#" style="color: #e2e8f0; text-decoration: none"
+                  >Sample Search Modules</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-2 col-sm-4" style="margin-bottom: 30px">
+            <h4 style="font-weight: bold; margin-bottom: 15px">Support</h4>
+            <ul class="list-unstyled" style="line-height: 2.2">
+              <li>
+                <a href="#" style="color: #e2e8f0; text-decoration: none"
+                  >Password Retrieval</a
+                >
+              </li>
+              <li>
+                <a href="#" style="color: #e2e8f0; text-decoration: none"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row" style="margin-top: 50px; margin-bottom: 50px">
+          <div class="col-md-8 col-md-offset-2">
+            <a
+              href="#"
+              class="btn btn-block"
+              style="
+                background-color: #f84b5e;
+                color: #ffffff;
+                font-size: 18px;
+                font-weight: bold;
+                padding: 15px;
+                border-radius: 8px;
+                border: none;
+              "
+            >
+              List Your Business Now
+              <span
+                class="glyphicon glyphicon-plus"
+                aria-hidden="true"
+                style="margin-left: 5px"
+              ></span>
+            </a>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-12 text-center">
+            <p style="font-size: 13px; color: #e2e8f0; margin: 0">
+              &copy; 2026 All-In-One Demo - Brilliant Directories All Rights
+              Reserved.
+              <a href="#" style="color: #e2e8f0; text-decoration: none"
+                >Terms of Use</a
+              >
+              |
+              <a href="#" style="color: #e2e8f0; text-decoration: none"
+                >Privacy Policy</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="jquery.js"></script>
+    <script src="admin-logic.js"></script>
+  </body>
+</html>
